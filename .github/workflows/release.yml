@@ -11,7 +11,7 @@ permissions: read-all
 
 jobs:
   release:
-    uses: "Mosher-Labs/.github/.github/workflows/release.yml@3779e7c4a9648925be521ff6c3d298b507972c85" # v0.13.1
+    uses: "Mosher-Labs/.github/.github/workflows/release.yml@f4221a86b43b538ca232f6bb3d41ebdbf3e4fa12" # v0.13.3
     secrets: inherit
     permissions:
       contents: write
